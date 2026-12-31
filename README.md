@@ -46,6 +46,7 @@ With additional configuration, Diplomat supports even more vector tilesets, incl
 - [Maptoolkit](https://docs.maptoolkit.com/vector-tiles/schema-reference/#standard-fields)
 - [OpenHistoricalMap](https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Reuse#Vector_tiles)
 - [Shortbread](https://shortbread-tiles.org/schema/) implementations, e.g., [OpenStreetMap.org](https://vector.openstreetmap.org/), [VersaTiles](https://github.com/versatiles-org/versatiles-generator/)
+- Thunderforest [Outdoors](https://www.thunderforest.com/docs/thunderforest.outdoors-v2/) and [Transport](https://www.thunderforest.com/docs/thunderforest.transport-v2/)
 
 ## Installation
 
@@ -267,7 +268,7 @@ Parameters:
 - **`locales`** (`string[]`): Locales of the name fields to include.
 - **`options.includesLegacyFields`** (`boolean`): Whether to include the older fields that include underscores, for layers that have not transitioned to the colon syntax.
 - **`options.unlocalizedNameProperty`** (`string`): The name of the property holding the unlocalized name.
-- **`options.localizedNamePropertyFormat`** (`string`): The format of properties holding localized names, where `$1` is replaced by an IETF language tag.
+- **`options.localizedNamePropertyFormat`** (`string`): The format of properties holding localized names, where `$1` is replaced by an IETF language tag. For Mapbox Streets, Maptoolkit, OpenHistoricalMap, Shortbread, or Thunderforest, set this option to `name_$1`.
 
 Example:
 
