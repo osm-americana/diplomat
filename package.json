@@ -35,10 +35,10 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc && esbuild index.js --bundle --minify --sourcemap --outdir=dist",
+    "build": "tsc && esbuild index.js --target=es2017 --bundle --minify --sourcemap --outdir=dist",
     "clean": "shx rm -rf dist build",
     "format": "prettier --write --list-different .",
-    "start": "shx cp -r example dist && open 'http://127.0.0.1:8000/example/#map=4/40.5/-94&language=got' && esbuild index.js --bundle --outdir=dist --servedir=dist --watch",
+    "start": "shx cp -r example dist && open 'http://127.0.0.1:8000/example/#map=4/40.5/-94&language=got' && esbuild index.js --target=es2017 --bundle --outdir=dist --servedir=dist --watch",
     "test": "node --import ./test/setup.mjs --test 'index.spec.mjs'"
   },
   "peerDependencies": {
